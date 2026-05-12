@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "oQW7eDwCED8d_daqp8Xdy"
+uri = "file://src/assets/images/hero-hatchery.png"
+type = "image"
+title = "Modern commercial hatchery hero"
+
+[[generated]]
+id = "ahlVOrFTEc3Fadow9ODOg"
+uri = "file://src/assets/images/day-old-chicks.png"
+type = "image"
+title = "Healthy day old chicks"
+
+[[generated]]
+id = "kpa1s6KrNEmawWo9rCCeh"
+uri = "file://src/assets/images/poultry-feeds.png"
+type = "image"
+title = "Stacked poultry feed bags"
+
+[[generated]]
+id = "zACn6vQx1m3KXpHqDrcCX"
+uri = "file://src/assets/images/vet-supplies.png"
+type = "image"
+title = "Veterinary poultry supplies"
+
+[[generated]]
+id = "oHB0q_LKXbRJhB5YRvKIA"
+uri = "file://src/assets/images/delivery-truck.png"
+type = "image"
+title = "Commercial delivery truck"
+
+[[generated]]
+id = "X8jQzyOB1yQ2gK6exGNSQ"
+uri = "file://src/assets/images/farmer-portrait.png"
+type = "image"
+title = "Confident East African farmer"
+
+[[generated]]
+id = "Ny3u_mipFDFUvLO19IoFa"
+uri = "file://src/assets/images/hatchery-ops.png"
+type = "image"
+title = "Modern hatchery operations"

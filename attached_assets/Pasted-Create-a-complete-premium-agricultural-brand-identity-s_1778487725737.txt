@@ -1,0 +1,256 @@
+Create a complete premium agricultural brand identity system and website branding guide inspired by the uploaded “KK VET FEED SUPPLIES” logo.
+
+The final output should feel like a modern East African agri-commerce and veterinary supply company that is:
+- Professional
+- Trustworthy
+- Operationally strong
+- Farmer-friendly
+- Logistics-driven
+- Commercially scalable
+
+The design direction should combine:
+- Agricultural professionalism
+- Veterinary trust
+- Modern e-commerce UX
+- Hatchery/feed supply aesthetics
+- East African commercial practicality
+
+====================================================
+BRAND FOUNDATION
+====================================================
+
+Brand Name:
+KK VET FEED SUPPLIES
+
+Industry:
+Agriculture / Veterinary / Poultry / Hatchery / Animal Health / Feed Supply
+
+Core Brand Personality:
+- Reliable
+- Practical
+- Clean
+- Hardworking
+- Rural + modern hybrid
+- Trustworthy
+- Distribution-focused
+- Farmer-centric
+
+Target Customers:
+- Poultry farmers
+- Hatcheries
+- Agro vets
+- Livestock farmers
+- Commercial farms
+- Rural distributors
+- Veterinary professionals
+
+====================================================
+VISUAL BRAND DIRECTION
+====================================================
+
+Use the uploaded logo as the core visual identity reference.
+
+Extract and build around:
+- Existing logo typography
+- Existing color direction
+- Existing agricultural symbolism
+- Existing veterinary/feed supply tone
+
+Expand the identity into a full modern brand system.
+
+The branding should visually communicate:
+- Growth
+- Livestock health
+- Poultry productivity
+- Distribution capability
+- Reliability
+- Commercial scale
+
+====================================================
+COLOR SYSTEM
+====================================================
+
+Primary Colors:
+- Deep agricultural green
+- Rich veterinary blue
+- Warm golden yellow accents
+- Clean white backgrounds
+
+Suggested palette:
+- Forest Green #1F5E3B
+- Vet Blue #1E4D8F
+- Golden Feed Yellow #D9A404
+- Earth Brown #6B4A2E
+- Clean White #F8F9F7
+
+Rules:
+- Green = trust + agriculture
+- Blue = professionalism + veterinary reliability
+- Yellow = chicks/feed/energy
+- White = cleanliness and medical trust
+
+====================================================
+TYPOGRAPHY
+====================================================
+
+Create a typography system suitable for:
+- Websites
+- Product labels
+- Packaging
+- Trucks
+- Social media
+- Invoices
+- Agro vet storefront branding
+
+Headings:
+- Bold geometric sans-serif
+- Strong and modern
+- Highly readable
+
+Body:
+- Clean modern sans-serif
+- Mobile optimized
+- Friendly but professional
+
+Typography feeling:
+- Operational
+- Commercial
+- Accessible
+- Agricultural-modern
+
+====================================================
+WEBSITE BRANDING SYSTEM
+====================================================
+
+Design a complete responsive website branding system including:
+
+1. Homepage Hero
+- Large agricultural visuals
+- Poultry/chicks/feed imagery
+- Operational scale visuals
+- CTA buttons
+- Hatch availability banner
+
+2. Navigation Style
+- Sticky navigation
+- Modern agri-commerce style
+- Mobile-first
+
+3. Product Cards
+Include:
+- Product image
+- Retail price
+- Category
+- Order button
+- Stock availability
+
+4. Hatch Availability Section
+- Live hatch schedule design
+- Booking cards
+- Date indicators
+- Availability tags
+
+5. Trust Sections
+Include:
+- Delivery trucks
+- Branches
+- Farmer testimonials
+- Veterinary support
+- Operational facilities
+
+6. Footer Design
+Include:
+- Branches
+- Contacts
+- Payment methods
+- WhatsApp integration
+- Social links
+
+====================================================
+E-COMMERCE STYLE
+====================================================
+
+The website should feel like:
+- A lightweight agricultural Amazon
+- Modern agri-commerce
+- Mobile-first for rural Uganda
+- Fast and practical
+
+Include:
+- WhatsApp order buttons
+- Mobile money integration sections
+- Branch pickup options
+- Product filtering
+- Search functionality
+
+====================================================
+BRAND APPLICATION MOCKUPS
+====================================================
+
+Generate branding concepts for:
+- Product packaging
+- Feed bags
+- Chick boxes
+- Delivery trucks
+- Staff uniforms
+- Agro vet storefront
+- Invoice templates
+- Social media posts
+- Facebook banners
+- WhatsApp business profile
+- Product stickers
+- Vaccination product labels
+
+====================================================
+IMAGE STYLE
+====================================================
+
+Use image direction inspired by:
+- Commercial poultry farms
+- Modern hatcheries
+- East African agriculture
+- Veterinary operations
+- Clean logistics systems
+
+Images should feel:
+- Warm
+- Professional
+- Realistic
+- Operational
+- Trustworthy
+
+====================================================
+UI/UX STYLE
+====================================================
+
+Design language:
+- Rounded cards
+- Clean shadows
+- Soft gradients
+- Spacious layouts
+- Strong CTA buttons
+- Mobile optimized
+- Modern dashboard-like sections
+
+Avoid:
+- Overly corporate sterile design
+- Overly rustic design
+- Cluttered layouts
+
+====================================================
+DELIVERABLES
+====================================================
+
+Generate:
+1. Full branding guide
+2. Color palette system
+3. Typography guide
+4. UI component system
+5. Website homepage concept
+6. Product card system
+7. Brand application mockups
+8. Social media branding direction
+9. Packaging branding concepts
+10. Mobile-first responsive design system
+
+The final output should feel investment-ready, scalable, and commercially credible for a growing East African agricultural supply company.

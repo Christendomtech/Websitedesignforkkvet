@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="currentColor" aria-label="Christendom Technologies">
+  
+  <path d="M100 12a88 88 0 1 0 0 176 88 88 0 0 0 62-26l-22-22a57 57 0 1 1 0-80l22-22A88 88 0 0 0 100 12Z"></path>
+  
+  <g>
+    
+    <rect x="94" y="50" width="12" height="100"></rect>
+    <rect x="80" y="50" width="40" height="6"></rect>
+    <rect x="80" y="144" width="40" height="6"></rect>
+    
+    <rect x="50" y="94" width="100" height="12"></rect>
+    <rect x="50" y="80" width="6" height="40"></rect>
+    <rect x="144" y="80" width="6" height="40"></rect>
+  </g>
+  
+  <g>
+    
+    <rect x="68" y="64" width="4" height="20"></rect><rect x="60" y="72" width="20" height="4"></rect>
+    
+    <rect x="128" y="64" width="4" height="20"></rect><rect x="120" y="72" width="20" height="4"></rect>
+    
+    <rect x="68" y="116" width="4" height="20"></rect><rect x="60" y="124" width="20" height="4"></rect>
+    
+    <rect x="128" y="116" width="4" height="20"></rect><rect x="120" y="124" width="20" height="4"></rect>
+  </g>
+</svg>
